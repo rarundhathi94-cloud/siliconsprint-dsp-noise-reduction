@@ -1,0 +1,12 @@
+datapoint,snr_before_db,snr_after_db,snr_improvement_db,latency_ms
+case_001_mixture,-10.070,1.548,11.618,263.6
+case_002_mixture,-3.767,1.862,5.629,275.4
+case_003_mixture,-5.104,1.959,7.063,252.0
+case_004_mixture,-8.486,-7.875,0.611,311.4
+case_005_mixture,-1.132,1.760,2.892,255.7
+case_006_mixture,-13.259,-11.264,1.995,253.4
+case_007_mixture,-0.461,-0.260,0.200,289.7
+case_008_mixture,-5.648,-4.433,1.215,258.3
+case_009_mixture,-9.004,-3.183,5.821,260.3
+case_010_mixture,-8.624,-7.196,1.428,250.7
+results_mixture_filtered,nan,nan,nan,182.0
